@@ -1,0 +1,48 @@
+# Local Claude Code settings
+.claude/
+
+# Third-party tool checked out in-tree (has its own .git)
+vsr_test/
+
+# Pipeline outputs (generated per run)
+output/
+
+# Music fallback library (user-local, large MP3s)
+music/
+
+# Sample / test media at repo root
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.mkv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
